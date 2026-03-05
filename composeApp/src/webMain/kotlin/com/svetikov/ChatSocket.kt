@@ -26,7 +26,7 @@ class ChatSocket(private val client: HttpClient) {
         session = client.webSocketSession {
             url{
                 protocol = URLProtocol.WS
-                host = "localhost"
+                host = "192.168.0.110"
                 port = 8099
                 path("chat")
             }

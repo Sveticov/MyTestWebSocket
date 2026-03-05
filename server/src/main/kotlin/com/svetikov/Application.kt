@@ -12,7 +12,7 @@ import kotlinx.coroutines.channels.consumeEach
 import kotlin.time.Duration.Companion.seconds
 
 fun main() {
-    embeddedServer(Netty, port = SERVER_PORT/*, host = "0.0.0.0", module = Application::module*/) {
+    embeddedServer(Netty, port = SERVER_PORT, host = "192.168.0.110"/*, module = Application::module*/) {
         install(WebSockets) {
             pingPeriod = 15.seconds
             timeout = 30.seconds
